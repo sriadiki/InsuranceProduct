@@ -1,0 +1,41 @@
+{
+  "name": "insurance-broker-portal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "setup": "tsx scripts/setup-infrastructure.ts",
+    "seed": "tsx scripts/seed-demo-data.ts",
+    "generate-sitemap": "tsx scripts/generate-sitemaps.ts"
+  },
+  "dependencies": {
+    "@supabase/auth-helpers-nextjs": "^0.8.7",
+    "@supabase/supabase-js": "^2.39.0",
+    "next": "^14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@vitest/ui": "^1.2.0",
+    "autoprefixer": "^10.4.17",
+    "dotenv": "^17.3.1",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.1.0",
+    "fast-check": "^3.23.2",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}
